@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active Gates — Hunter Association</title>
+  <meta name="description" content="Live monitoring of active dungeon gates, difficulty ranks, locations, and clearance status.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particle-canvas"></canvas>
+  <div class="page-transition"></div>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">HA</div>
+      <div>
+        <div class="logo-text">HUNTER ASSOCIATION</div>
+        <div class="logo-sub">Gate Evaluation System</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="evaluate.html">Evaluate</a></li>
+      <li><a href="hunters.html">Rankings</a></li>
+      <li><a href="gates.html" class="active">Gates</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top: 130px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Rift Radar</span>
+        <h2 class="section-title">Active <span>Dungeon Gates</span></h2>
+        <p class="section-desc">Real-time status feed of monitored gates across all districts.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="gate-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <span class="rank-badge rank-S">S-RANK</span>
+            <span class="status-badge status-active">● Active</span>
+          </div>
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.25rem; margin-bottom:0.4rem;">Jeju Island Gate</h3>
+          <p style="font-size:0.85rem; color:#777; margin-bottom:0.8rem;">Location: Jeju Sector 4</p>
+          <p style="font-size:0.88rem; color:#555; line-height:1.5;">Extreme mana concentration. High-tier ant-type magic beasts detected inside dungeon perimeter.</p>
+        </div>
+
+        <div class="gate-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <span class="rank-badge rank-A">A-RANK</span>
+            <span class="status-badge status-active">● Active</span>
+          </div>
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.25rem; margin-bottom:0.4rem;">Seoul Station Rift</h3>
+          <p style="font-size:0.85rem; color:#777; margin-bottom:0.8rem;">Location: Central Seoul</p>
+          <p style="font-size:0.88rem; color:#555; line-height:1.5;">A-Rank raid strike team deployed under Hunters Guild supervision.</p>
+        </div>
+
+        <div class="gate-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <span class="rank-badge rank-B">B-RANK</span>
+            <span class="status-badge status-cleared">✓ Cleared</span>
+          </div>
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.25rem; margin-bottom:0.4rem;">Incheon Port Gate</h3>
+          <p style="font-size:0.85rem; color:#777; margin-bottom:0.8rem;">Location: Incheon Dock #3</p>
+          <p style="font-size:0.88rem; color:#555; line-height:1.5;">Successfully cleared by White Tiger Guild strike squad. Crystal extraction ongoing.</p>
+        </div>
+
+        <div class="gate-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <span class="rank-badge rank-C">C-RANK</span>
+            <span class="status-badge status-cleared">✓ Cleared</span>
+          </div>
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.25rem; margin-bottom:0.4rem;">Busan Quarry Gate</h3>
+          <p style="font-size:0.85rem; color:#777; margin-bottom:0.8rem;">Location: Busan District 2</p>
+          <p style="font-size:0.88rem; color:#555; line-height:1.5;">Cleared by mid-tier raid team. No casualties reported.</p>
+        </div>
+
+        <div class="gate-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <span class="rank-badge rank-D">D-RANK</span>
+            <span class="status-badge status-failed">✖ Danger Red</span>
+          </div>
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.25rem; margin-bottom:0.4rem;">Double Dungeon Anomaly</h3>
+          <p style="font-size:0.85rem; color:#777; margin-bottom:0.8rem;">Location: D-Rank Temple Rift</p>
+          <p style="font-size:0.88rem; color:#555; line-height:1.5;">Hidden Cartenon Temple door discovered. Emergency response team dispatched.</p>
+        </div>
+
+        <div class="gate-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <span class="rank-badge rank-E">E-RANK</span>
+            <span class="status-badge status-cleared">✓ Cleared</span>
+          </div>
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.25rem; margin-bottom:0.4rem;">Gangnam Subway Rift</h3>
+          <p style="font-size:0.85rem; color:#777; margin-bottom:0.8rem;">Location: Gangnam Underground</p>
+          <p style="font-size:0.88rem; color:#555; line-height:1.5;">Routine E-rank goblin gate successfully closed by solo hunter raid.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 <span>Hunter Association International</span> — All Gates Monitored</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

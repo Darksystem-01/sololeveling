@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hunter Association International — Gate Evaluation System</title>
+  <meta name="description" content="Official Hunter Association Gate Evaluation and Monitoring Portal. Track active dungeon gates, rank clearances, and hunter classifications.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!--
+      [INTERNAL NOTE — REMOVE BEFORE DEPLOYMENT]
+      API endpoint for gate evaluation: /api/evaluate_gate
+      Method: POST | Param: hunter_id
+      Backend maintainer: thomas@hunter-association.local
+  -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="page-transition"></div>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">HA</div>
+      <div>
+        <div class="logo-text">HUNTER ASSOCIATION</div>
+        <div class="logo-sub">Gate Evaluation System</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="evaluate.html">Evaluate</a></li>
+      <li><a href="hunters.html">Rankings</a></li>
+      <li><a href="gates.html">Gates</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="arise-wrapper">
+      <div class="arise-content">
+        <div class="hero-badge">
+          <span class="dot"></span> Global Gate Monitoring Live
+        </div>
+      </div>
+      <div class="arise-content">
+        <h1>Hunter Association<br><span class="highlight">Gate Evaluation System</span></h1>
+      </div>
+      <div class="arise-content">
+        <p class="hero-sub">Empowering global hunters through real-time mana reading, dungeon danger assessment, and rank authorization.</p>
+        <p class="hero-desc">The Hunter Association International oversees all magic dimensional rifts worldwide. Access real-time gate metrics, submit hunter IDs for clearance verification, and monitor active raid deployment statuses across all jurisdictions.</p>
+      </div>
+      <div class="arise-content">
+        <div class="hero-actions">
+          <a href="evaluate.html" class="btn-primary">Evaluate Your Gate Level &rarr;</a>
+          <a href="gates.html" class="btn-secondary">View Active Gates</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-number">1,420+</div>
+        <div class="stat-label">Active Gates</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">S-Rank</div>
+        <div class="stat-label">Max Threat Level</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">99.8%</div>
+        <div class="stat-label">Raid Accuracy</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Core Features</span>
+        <h2 class="section-title">Designed for <span>Hunter Safety</span> &amp; Control</h2>
+        <p class="section-desc">Our automated evaluation infrastructure processes thousands of hunter profiles and dimensional rift signatures every second.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.3rem; margin-bottom:0.8rem; color:var(--purple);">Mana Resonance Analysis</h3>
+          <p style="font-size:0.88rem; color:#666; line-height:1.6;">Precise measurement of individual hunter mana density to determine recommended dungeon entry tiers.</p>
+        </div>
+        <div class="card">
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.3rem; margin-bottom:0.8rem; color:var(--purple);">Automated Gate Clearance</h3>
+          <p style="font-size:0.88rem; color:#666; line-height:1.6;">Instant validation of raid permits and team authorization via our central evaluation backend.</p>
+        </div>
+        <div class="card">
+          <h3 style="font-family:'Rajdhani',sans-serif; font-size:1.3rem; margin-bottom:0.8rem; color:var(--purple);">Red Gate Detection</h3>
+          <p style="font-size:0.88rem; color:#666; line-height:1.6;">Early warning radar systems detecting dimensional locks and anomalous magic power fluctuations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 <span>Hunter Association International</span> — All Gates Monitored</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

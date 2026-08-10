@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gate Evaluation — Hunter Association</title>
+  <meta name="description" content="Evaluate your Hunter ID for active gate clearance and raid authorization level.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particle-canvas"></canvas>
+  <div class="page-transition"></div>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">HA</div>
+      <div>
+        <div class="logo-text">HUNTER ASSOCIATION</div>
+        <div class="logo-sub">Gate Evaluation System</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="evaluate.html" class="active">Evaluate</a></li>
+      <li><a href="hunters.html">Rankings</a></li>
+      <li><a href="gates.html">Gates</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top: 130px; min-height: 85vh;">
+    <div class="container" style="max-width: 650px;">
+      <div class="section-header">
+        <span class="section-tag">Evaluation Portal</span>
+        <h2 class="section-title">Gate Clearance <span>Verification</span></h2>
+        <p class="section-desc">Submit your registered Hunter ID to verify your dungeon entry permits, rank status, and active gate authorization level.</p>
+      </div>
+
+      <div class="card" style="box-shadow: 0 10px 40px rgba(74,0,224,0.1);">
+        <form id="eval-form">
+          <div class="form-group">
+            <label for="hunter_id">Enter Your Hunter ID</label>
+            <input type="text" id="hunter_id" name="hunter_id" placeholder="e.g., H-77492 or S-001" required>
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Evaluate Gate Clearance</button>
+        </form>
+
+        <div id="eval-result"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 <span>Hunter Association International</span> — All Gates Monitored</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /api/
+Disallow: /admin/
+Disallow: /internal/
+
+# Legacy gate evaluation API — do not index
+# POST /api/evaluate_gate (param: hunter_id)

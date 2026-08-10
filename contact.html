@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Hunter Association International</title>
+  <meta name="description" content="Contact Hunter Association International for gate reporting, hunter inquiries, and official correspondence.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+    @media(max-width:768px){ .contact-grid{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <canvas id="particle-canvas"></canvas>
+  <div class="page-transition"></div>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">HA</div>
+      <div>
+        <div class="logo-text">HUNTER ASSOCIATION</div>
+        <div class="logo-sub">Gate Evaluation System</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="evaluate.html">Evaluate</a></li>
+      <li><a href="hunters.html">Rankings</a></li>
+      <li><a href="gates.html">Gates</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <section class="section" style="padding-top:130px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reach Us</span>
+        <h2 class="section-title">Contact <span>Headquarters</span></h2>
+        <p class="section-desc">For gate reports, hunter complaints, and official inquiries — reach our operations desk.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="card" style="box-shadow:0 10px 40px rgba(74,0,224,0.1);">
+          <h3 style="font-family:'Rajdhani',sans-serif;font-size:1.3rem;color:var(--purple);margin-bottom:1.5rem;">Send a Message</h3>
+          <form id="contact-form" onsubmit="handleContact(event)">
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Describe your inquiry..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Send Message &rarr;</button>
+          </form>
+          <div id="contact-result" style="display:none;margin-top:1rem;padding:1rem;border-radius:8px;background:rgba(68,187,68,0.1);border:1px solid rgba(68,187,68,0.3);color:#44BB44;font-size:0.9rem;">
+            ✓ Message sent successfully. Our team will respond within 24 hours.
+          </div>
+        </div>
+
+        <!-- Info + Dungeon Map -->
+        <div>
+          <div class="card" style="margin-bottom:1.5rem;">
+            <h3 style="font-family:'Rajdhani',sans-serif;font-size:1.3rem;color:var(--purple);margin-bottom:1.2rem;">Contact Information</h3>
+            <div class="info-row">
+              <div class="info-icon">📍</div>
+              <div>
+                <div class="info-label">Headquarters</div>
+                <div class="info-value">77 Mana Tower, Seoul Central District, South Korea</div>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">📞</div>
+              <div>
+                <div class="info-label">Operations Hotline</div>
+                <div class="info-value">+82-2-9999-7777</div>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">✉️</div>
+              <div>
+                <div class="info-label">General Inquiries</div>
+                <div class="info-value">admin@hunter-association.local</div>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">🕐</div>
+              <div>
+                <div class="info-label">Operating Hours</div>
+                <div class="info-value">24/7 — Gates Never Sleep</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CSS Art Dungeon Map -->
+          <div class="dungeon-map">
+            <div class="gate-marker" style="top:22%;left:28%;"></div>
+            <div class="gate-marker" style="top:55%;left:62%;animation-delay:0.5s;background:#4A00E0;box-shadow:0 0 12px #4A00E0,0 0 24px rgba(74,0,224,0.5);"></div>
+            <div class="gate-marker" style="top:75%;left:35%;animation-delay:1s;width:10px;height:10px;background:#FFD700;box-shadow:0 0 12px #FFD700;"></div>
+            <div class="gate-marker" style="top:35%;left:70%;animation-delay:0.8s;width:12px;height:12px;"></div>
+
+            <!-- Grid lines label -->
+            <div style="position:absolute;top:1rem;left:0;right:0;text-align:center;font-family:'Rajdhani',sans-serif;font-size:0.7rem;color:rgba(0,212,255,0.7);letter-spacing:3px;text-transform:uppercase;">
+              Dungeon Map — Sector Overview
+            </div>
+
+            <!-- Coordinate markers -->
+            <div style="position:absolute;top:20%;left:10%;font-family:'Rajdhani',sans-serif;font-size:0.62rem;color:rgba(255,255,255,0.3);">N-4</div>
+            <div style="position:absolute;top:50%;left:50%;font-family:'Rajdhani',sans-serif;font-size:0.62rem;color:rgba(255,255,255,0.3);">C-0</div>
+            <div style="position:absolute;top:70%;left:75%;font-family:'Rajdhani',sans-serif;font-size:0.62rem;color:rgba(255,255,255,0.3);">S-7</div>
+
+            <div class="map-title">[ HUNTER ASSOCIATION HQ — LIVE FEED ]</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 <span>Hunter Association International</span> — All Gates Monitored</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function handleContact(e) {
+      e.preventDefault();
+      document.getElementById('contact-result').style.display = 'block';
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
